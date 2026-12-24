@@ -1,0 +1,19 @@
+ydfi, the Ydentifi command-line tool
+Copyright (c) 2026 Ydentifi Ltd. All rights reserved.
+
+The ydfi executables published in the releases of this repository form part
+of the Software licensed by Ydentifi Ltd. They are licensed only under one of
+the following, according to the licence held:
+
+  * a licence granted for a fee: the Terms of Service,
+    https://ydentifi.io/legal/terms
+
+  * a free-tier Licence Key: the Free Tier Terms,
+    https://ydentifi.io/legal/free-tier
+
+The source code of ydfi is not published. No rights over it are granted.
+
+Third-party components compiled into the executables are licensed under their
+own terms, which prevail over the terms above in respect of those components.
+They are listed, with the notices their licences require, in
+THIRD_PARTY_NOTICES.md in this repository.
