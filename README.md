@@ -1,40 +1,44 @@
 # ydfi
 
+Ydentifi provides infrastructure for authorization of exact actions and
+multi-factor authentication, on a self-hosted deployment.
+
 `ydfi` is the command-line tool a Ydentifi deployment is operated with. It
-stands a deployment up, reads its certificates, manages its secrets, installs
-its license, issues enrollment invites and administers a running server.
+stands a deployment up, reads its certificates, generates its encryption key,
+installs its license, issues enrollment invites and administers a running
+server.
 
 This repository holds the releases of `ydfi`. Its source code is not
 published.
 
-Release 1.0.0 deploys the Ydentifi server release 1.0.1:
+Release 1.0.1 deploys the Ydentifi server release 1.0.1:
 the image `docker.io/ydentifi/ydentifi-server@sha256:7698b08368beec0e5928047d23602f625091b0339afbf56ca8850e9cfd4b6d55`, pinned by digest. `ydfi --version` names the
 server image a `ydfi` deploys.
 
 ## Download
 
-Release 1.0.0 is published at
-https://github.com/ydentifi/ydfi-cli/releases/tag/v1.0.0. It holds one archive
+Release 1.0.1 is published at
+https://github.com/ydentifi/ydfi-cli/releases/tag/v1.0.1. It holds one archive
 for each platform, and each archive holds the executable `ydfi` and, beside
 it, `THIRD_PARTY_NOTICES.md`, the notices of the third-party components
 compiled into `ydfi`:
 
-- macOS on Intel (amd64): `ydfi-1.0.0-darwin-amd64.tar.gz`
-- macOS on Apple silicon (arm64): `ydfi-1.0.0-darwin-arm64.tar.gz`
-- Linux on x86-64 (amd64): `ydfi-1.0.0-linux-amd64.tar.gz`
-- Linux on ARM64 (arm64): `ydfi-1.0.0-linux-arm64.tar.gz`
+- macOS on Intel (amd64): `ydfi-1.0.1-darwin-amd64.tar.gz`
+- macOS on Apple silicon (arm64): `ydfi-1.0.1-darwin-arm64.tar.gz`
+- Linux on x86-64 (amd64): `ydfi-1.0.1-linux-amd64.tar.gz`
+- Linux on ARM64 (arm64): `ydfi-1.0.1-linux-arm64.tar.gz`
 
 Beside the archives are `SHA256SUMS`, the SHA-256 of each archive;
 `SHA256SUMS.sig`, the OpenSSH signature of `SHA256SUMS` by Ydentifi; and
-`ydfi-1.0.0.signature.json`, Ydentifi's full signature of the archives,
+`ydfi-1.0.1.signature.json`, Ydentifi's full signature of the archives,
 which `ydfi` itself checks.
 
 An archive is downloaded together with the two files that verify it; for
 Linux on x86-64:
 
 ```sh
-base=https://github.com/ydentifi/ydfi-cli/releases/download/v1.0.0
-curl -fsSLO "$base/ydfi-1.0.0-linux-amd64.tar.gz"
+base=https://github.com/ydentifi/ydfi-cli/releases/download/v1.0.1
+curl -fsSLO "$base/ydfi-1.0.1-linux-amd64.tar.gz"
 curl -fsSLO "$base/SHA256SUMS"
 curl -fsSLO "$base/SHA256SUMS.sig"
 ```
@@ -71,7 +75,7 @@ release's full signature:
 ## Run
 
 ```sh
-tar -xzf ydfi-1.0.0-linux-amd64.tar.gz
+tar -xzf ydfi-1.0.1-linux-amd64.tar.gz
 ./ydfi --help
 ```
 
